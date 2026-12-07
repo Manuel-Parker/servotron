@@ -87,8 +87,5 @@ Résultats mesurés en simulation :
 | Cercle de 35 cm de rayon | Écart de 4 cm à l'arrivée |
 | Suivi de ligne pendant 70 s | Ligne vue 100 % du temps |
 
-## Auteur
-
-Helmut EDOH
-Sharon MEMVOUTA
-Manuel Parker NGOUNOU
+Academic project — JUNIA-HEI Lille. All rights reserved.
+Equipe de 4, chef de projet 
